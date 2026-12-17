@@ -1,0 +1,13 @@
+[project]
+name = "silverware"
+version = "0.1.0"
+description = "Predict European league and Champions League winners"
+requires-python = ">=3.10"
+dependencies = ["pandas", "numpy", "scikit-learn", "lightgbm", "requests"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
